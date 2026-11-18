@@ -2,7 +2,7 @@
   "name": "timber/docs",
   "type": "library",
   "description": "Generate reference documentation for PHP classes used in Timber",
-  "homepage": "https://timber.github.io/docs/",
+  "homepage": "https://timber.github.io/docs/v2/",
   "license": "MIT",
   "version": "2.0.0",
   "authors": [
@@ -10,6 +10,11 @@
       "name": "Lukas Gaechter",
       "email": "lukas.gaechter@mind.ch",
       "homepage": "https://www.mind.ch"
+    },
+    {
+      "name": "Erik van der Bas",
+      "email": "erik@studiolemon.nl",
+      "homepage": "https://www.studiolemon.nl"
     }
   ],
   "require": {
