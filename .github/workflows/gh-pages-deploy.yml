@@ -33,12 +33,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           path: ./timber-docs
           token: ${{ github.token }}
       - name: Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           repository: timber/timber
           path: ./timber
@@ -49,7 +49,7 @@ jobs:
           node-version: lts/*
       - uses: 'shivammathur/setup-php@v2'
         with:
-          php-version: '8.2'
+          php-version: '8.4'
       - name: Install composer
         uses: ramsey/composer-install@v4
         with:
