@@ -38,7 +38,7 @@
     "css-loader": "^7.1.4",
     "eslint": "^10.2",
     "eslint-plugin-prettier": "^5.5.5",
-    "html-minifier": "^4.0.0",
+    "html-minifier": "^5.6.4",
     "luxon": "^3.7.2",
     "markdown-it": "^14.1",
     "markdown-it-anchor": "^9.2",
